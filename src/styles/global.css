@@ -1,0 +1,163 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #f4f8ff;
+  background: #001522;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  background: #001522;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.navbar {
+  height: 72px;
+  width: 100%;
+  background: #14243d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 3%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-logo {
+  font-family: Georgia, serif;
+  font-size: 43px;
+  font-style: italic;
+  letter-spacing: -3px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.nav-logo span {
+  color: #20cde2;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(25px, 6vw, 90px);
+}
+
+.nav-links a,
+.language-btn {
+  color: #edf4ff;
+  font-size: 13px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.language-btn:hover {
+  color: #20cde2;
+}
+
+.language-btn {
+  background: none;
+  border: none;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: #14243d;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+
+.confirmation-page {
+  min-height: 85vh;
+  background: #001522;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 20px;
+  color: white;
+  gap: 25px;
+}
+
+.confirmation-page h1 {
+  font-size: clamp(26px, 4vw, 38px);
+}
+
+.confirmation-page > p {
+  font-size: 17px;
+  color: #dce8f5;
+}
+
+.confirmation-page .confirmation-id {
+  font-size: 13px;
+  color: #20cde2;
+}
+
+.confirmation-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.status-badge {
+  background: #ed9d13;
+  color: white;
+  border-radius: 30px;
+  padding: 14px 30px;
+  font-weight: 700;
+}
