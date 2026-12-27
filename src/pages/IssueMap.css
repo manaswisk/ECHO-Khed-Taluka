@@ -1,0 +1,176 @@
+
+.issue-map-page {
+  width: min(1250px, 94%);
+  margin: auto;
+  padding: 55px 0;
+  min-height: 85vh;
+  color: #f4f8ff;
+}
+
+.issue-map-heading {
+  margin-bottom: 30px;
+}
+
+.map-tag {
+  color: #20cde2;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.issue-map-heading h1 {
+  font-size: clamp(28px, 5vw, 43px);
+  margin: 12px 0;
+}
+
+.issue-map-heading p,
+.map-note {
+  color: #aab8c9;
+}
+
+.map-dashboard {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 20px;
+}
+
+.map-sidebar {
+  background: #14243d;
+  border: 1px solid #263d58;
+  border-radius: 14px;
+  padding: 22px;
+  height: fit-content;
+}
+
+.sidebar-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #20cde2;
+  margin-bottom: 25px;
+}
+
+.sidebar-title h3 {
+  color: #f4f8ff;
+  font-size: 17px;
+}
+
+.map-sidebar label {
+  display: block;
+  font-size: 13px;
+  color: #aab8c9;
+  margin-bottom: 9px;
+}
+
+.map-sidebar select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: #071b2c;
+  color: white;
+  border: 1px solid #344a64;
+  outline: none;
+}
+
+.map-report-count {
+  border-top: 1px solid #263d58;
+  margin-top: 25px;
+  padding-top: 20px;
+}
+
+.map-report-count span {
+  color: #aab8c9;
+  font-size: 13px;
+}
+
+.map-report-count h2 {
+  color: #20cde2;
+  font-size: 32px;
+  margin-top: 8px;
+}
+
+.refresh-map {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px;
+  margin-top: 18px;
+  background: #203b55;
+  color: white;
+  border: 1px solid #34516c;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.map-legend {
+  border-top: 1px solid #263d58;
+  margin-top: 25px;
+  padding-top: 20px;
+}
+
+.map-legend h4 {
+  margin-bottom: 15px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c1ccda;
+  font-size: 13px;
+  margin: 12px 0;
+}
+
+.legend-item span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.map-area {
+  position: relative;
+  min-width: 0;
+  height: 550px;
+  border: 1px solid #263d58;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.issue-leaflet-map {
+  width: 100%;
+  height: 100%;
+  background: #071b2c;
+}
+
+.map-overlay-count {
+  position: absolute;
+  z-index: 500;
+  top: 15px;
+  right: 15px;
+  background: #14243d;
+  color: #20cde2;
+  border: 1px solid #34516c;
+  border-radius: 8px;
+  padding: 10px 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.map-note {
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+@media (max-width: 800px) {
+  .map-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .map-area {
+    height: 430px;
+  }
+}
