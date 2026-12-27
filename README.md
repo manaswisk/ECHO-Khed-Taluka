@@ -51,7 +51,7 @@ The project focuses on improving communication, accessibility, and transparency 
 
 Explore the application through the screenshots available in this repository.
 
-> Add your screenshots here using their actual GitHub file paths.
+screenshots
 
 ## 🚀 Live Demo
 
