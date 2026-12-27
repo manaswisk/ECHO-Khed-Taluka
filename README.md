@@ -51,7 +51,7 @@ The project focuses on improving communication, accessibility, and transparency 
 
 Explore the application through the screenshots available in this repository.
 
-screenshots
+ECHO-Khed-Taluka /screenshots/
 
 ## 🚀 Live Demo
 
