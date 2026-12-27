@@ -1,0 +1,142 @@
+
+/* FOOTER */
+
+.footer {
+  width: 100%;
+  margin-top: 65px;
+  padding: 45px 6% 18px;
+  background: #10213a;
+  border-top: 1px solid #263d58;
+  color: #aab8c9;
+  box-sizing: border-box;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr 1.2fr;
+  gap: 55px;
+  padding-bottom: 35px;
+}
+
+/* FOOTER LOGO */
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.footer-logo img {
+  display: block;
+  width: 165px;
+  height: 60px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.footer-logo:focus-visible {
+  outline: 2px solid #20cde2;
+  outline-offset: 4px;
+}
+
+/* BRAND DESCRIPTION */
+
+.footer-brand p,
+.footer-about p {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 380px;
+  margin: 0;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-links h3,
+.footer-about h3 {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 5px 0 18px;
+}
+
+/* FOOTER LINKS */
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-links a {
+  color: #aab8c9;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 12px;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #20cde2;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-top: 18px;
+  border-top: 1px solid #263d58;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p,
+.footer-bottom span {
+  font-size: 12px;
+  color: #8295ad;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 35px 6% 18px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  .footer-logo img {
+    width: 150px;
+    height: 55px;
+  }
+}
